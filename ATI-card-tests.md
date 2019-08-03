@@ -8,4 +8,6 @@ The distro should work on any ATI card with analog port (DVI-I or VGA), but thes
 * ATI 6870
 
 # Failed
-* RX 580 (NO ANALOG PORT/USING HDMI2VGA GIVES SOME PROBLEMS)
+* RX 580
+ * NO ANALOG PORT
+ * USING HDMI2VGA GIVES SOME PROBLEMS :-1: 
