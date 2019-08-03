@@ -1,4 +1,4 @@
-The distro should work on any card with analog port (DVI-I or VGA), but these card are used on our tests:
+The distro should work on any card with analog port (DVI-I or VGA), but these cards are used on our tests:
 
 # Success
 * ATI R9 270(X)
