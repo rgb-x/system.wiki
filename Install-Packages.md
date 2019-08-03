@@ -10,6 +10,11 @@ in console exec each script to install this packages.
 
 *downloads ~100MB, require ~500MB*
 
+# PPSSPP
+/opt/RGBux/installers/ppsspp.sh
+
+*require ~300MB*
+
 # Wine
 /opt/RGBux/installers/wine.sh
 
