@@ -1,1 +1,1 @@
-Welcome to the system wiki!
+Welcome to RGBux
