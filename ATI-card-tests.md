@@ -3,6 +3,7 @@ The distro should work on any card with analog port (DVI-I or VGA), but these ca
 # Success
 * ATI R9 270(X)
 * ATI 4350
+* ATI 5450
 * ATI 7470
 * ATI 6870
 
