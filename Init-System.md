@@ -1,3 +1,3 @@
 implemented logic
 
-![system-init](https://user-images.githubusercontent.com/560310/62408985-1795db00-b5d1-11e9-8cb8-ca31154eb45d.png)
+![system-init](https://user-images.githubusercontent.com/560310/62409167-b7ecff00-b5d3-11e9-9618-76e32eacfd6e.png)
