@@ -3,9 +3,11 @@ in console exec:
 ### /opt/RGBux/installers/kodi.sh
 *downloads ~100MB, require ~500MB*
 
+# PSCX2
 ### /opt/RGBux/installers/ps2.sh
 *downloads ~100MB, require ~500MB*
 
+# Wine
 ### /opt/RGBux/installers/wine.sh
 *require ~1GB*
 
