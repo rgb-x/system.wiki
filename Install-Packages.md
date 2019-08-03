@@ -13,7 +13,7 @@ in console exec each script to install this packages.
 # PPSSPP
 /opt/RGBux/installers/ppsspp.sh
 
-*require ~300MB*
+*require ~50MB*
 
 # Wine
 /opt/RGBux/installers/wine.sh
