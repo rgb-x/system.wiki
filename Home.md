@@ -1,1 +1,1 @@
-Welcome to RGBux
+Welcome to RGBux documentation.
