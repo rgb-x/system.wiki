@@ -2,8 +2,7 @@
 
 Pasos a seguir:
 * Instalar Glances:`sudo apt-get install glances`
-* Creación de servicio de inicio automático del servidor web
-Creación de fichero /etc/systemd/system/glances.service:
+* Creación de fichero /etc/systemd/system/glances.service:
 > [Unit]
 > Description=Glances
 > After=network.target
@@ -15,7 +14,7 @@ Creación de fichero /etc/systemd/system/glances.service:
 > [Install]
 > WantedBy=multi-user.target
 
-* Enlace del servico al inicio del pc: `sudo systemctl enable glances.service`
+* Enlace del servicio al inicio del pc: `sudo systemctl enable glances.service`
 * Reiniciar el pc y acceder desde la misma red a su dirección ip en el puerto 61208, por ejemplo: http://192.168.1.105:61208/
 
 (<a href="https://ibb.co/KGgfyJS"><img src="https://i.ibb.co/fSWy0sL/rgbux-Glances-Google-Chrome.jpg" alt="rgbux-Glances-Google-Chrome" border="0"></a>)
