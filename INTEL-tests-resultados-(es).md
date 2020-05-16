@@ -8,7 +8,7 @@
 * GMAME: con super_width
 
 ## Testeado correctamente
-* Instalación: Correcta desde #rc6
+* Instalación: Correcta desde #rc5
 * Retroarch: con super_width a partir de 1920 todos los cores que he probado han funcionado correctamente.
 * switchres: funciona perfectamente tanto en modos entrelazados como en super-resoluciones.
 
