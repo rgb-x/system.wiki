@@ -11,3 +11,6 @@ The distro should work on any ATI card with analog port (DVI-I or VGA), but thes
 * RX 580
   * NO ANALOG PORT
   * USING HDMI2VGA GIVES SOME PROBLEMS :-1: 
+
+![imagen](https://user-images.githubusercontent.com/560310/82125229-d6a83500-97a4-11ea-8815-6b2f98b49d83.png)
+(green zone are card with vulkan support)
