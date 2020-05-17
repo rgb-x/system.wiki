@@ -1,6 +1,6 @@
 Welcome to RGBux documentation.
 
-### [Install Guide (Spanish) ](https://github.com/rgb-x/system/wiki/Guia-de-Instalaci%C3%B3n-(es))
+### [Install Guide (Spanish) ](https://github.com/rgb-x/system/wiki/%5B001%5D-Guia-de-Instalaci%C3%B3n-(es))
 
 # RGBux PATHS
 
