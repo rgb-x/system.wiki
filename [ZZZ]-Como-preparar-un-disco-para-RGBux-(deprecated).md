@@ -1,4 +1,8 @@
-Si disponemos de un disco mayor de 2 tb, debemos preparar las particiones del disco, para ellos vamos a usar gparted live, lo podemos descargar desde nuestro grupo RGB-uX Soporte.
+# DEPRECATED / SIN USO
+Ya se pueden configurar las particiones desde el propio instalador esto proceso ya no es necesario :+1: 
+
+# Tutorial
+Si disponemos de un disco mayor de 2 tb, debemos preparar las particiones del disco, para ellos vamos a usar gparted live o cualquier live de ubuntu e iniciar *gparted* desde el escritorio.
 Es una imagen iso, la grabamos en un pendrive con Rufus, o balena.
 Una vez arrancado Gparted , y partiendo que tenemos un disco grande , en este ejemplo voy a usar uno de 2 Tb. En primer lugar vamos a proceder a hacer una particion de 500 mbs, una partición primaria, esta partición debe estar formateada con el sistema de archivos "fat32":
 ![photo_2019-08-03_23-20-09](https://user-images.githubusercontent.com/51505710/62417098-d55bb080-b647-11e9-9903-07883b5c8f22.jpg)
