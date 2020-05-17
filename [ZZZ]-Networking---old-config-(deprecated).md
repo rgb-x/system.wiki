@@ -1,6 +1,6 @@
 # DEPRECATED / SIN USO
 
-Esta configuración manual ya no es necesaria, activa la red desde RGBux, DHCP-b1
+:warning: Esta configuración manual ya no es necesaria, activa la red desde RGBux, DHCP-b1
 
 ### Como recuperar la red, tras la instalación de RGBux *por @sirmagb00*
 
