@@ -42,15 +42,15 @@ _permite coger los otros valores por defecto de retroarch, además SIEMPRE debe 
 Para orientarnos en el botón que deseamos asignar al mando veréis que cada acción tiene asignada una tecla, y a continuación un botón. La tecla nos sirve de referencia. Por ejemplo el botón **(A)**, tiene asignada la tecla **[A]** del teclado. 
 
 
-Si durante el juego entramos a las opciones de retroarch en settings:
+Iniciad un juego y pulsad F1 para entrar en las opciones de retroarch, **settings**:
 ![01](https://user-images.githubusercontent.com/51505710/63371931-55428400-c385-11e9-910d-972a8bf438d7.jpg)
 
 
-Luego buscamos la opcion input:
+Luego buscamos la opción **input**:
 ![02](https://user-images.githubusercontent.com/51505710/63371978-6db29e80-c385-11e9-8f4d-e422500f7407.jpg)
 
 
-y dentro de input user 1 binds:
+y dentro de input **user 1 binds**:
 ![03](https://user-images.githubusercontent.com/51505710/63372009-828f3200-c385-11e9-9779-3bc40989e220.jpg)
 
 
