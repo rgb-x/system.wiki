@@ -8,7 +8,7 @@
 6. [Primer Arranque](#primer-arranque)
 
 # Iniciar RGBux
-En primer lugar descargamos la [última ISO de nuestra distro](https://github.com/rgb-x/pool/releases), esta disponible desde varias plataformas, podéis elegir la que queráis. Una vez descargada la grabáis en un pendrive, ya sea con [BALENA](https://www.balena.io/etcher/), [RUFUS](https://rufus.ie/). Se puede testear la distro desde el propio Live, pero debemos realizar la instalación en el PC: usando un monitor normal de PC y una tarjeta ATI. **Importante las tarjetas NVIDIA no funcionarán correctamente ([ver tests](https://github.com/rgb-x/system/wiki/NVIDIA-tests---resultados-(es))) y las INTEL no tienen soporte ([ver tests](https://github.com/rgb-x/system/wiki/INTEL-tests-resultados-(es))).**
+En primer lugar descargamos la [última ISO de nuestra distro](https://github.com/rgb-x/pool/releases), esta disponible desde varias plataformas, podéis elegir la que queráis. Una vez descargada la grabáis en un pendrive, ya sea con [BALENA](https://www.balena.io/etcher/), [RUFUS](https://rufus.ie/). Se puede testear la distro desde el propio Live, pero debemos realizar la instalación en el PC: usando un monitor normal de PC y una tarjeta ATI. **Importante las tarjetas NVIDIA no funcionarán correctamente ([ver tests](https://github.com/rgb-x/system/wiki/%5BTEST%5D-NVIDIA-cards-(es))) y las INTEL no tienen soporte ([ver tests](https://github.com/rgb-x/system/wiki/%5BTEST%5D-INTEL-cards-(es))).**
 
 En el arranque del PC, se puede elegir desde las opciones de boot de la placa base, si queremos un arranque LEGACY o UEFI. Cualquiera de los dos son válidos. Yo por ejemplo voy a escoger el arranque UEFI:
 
