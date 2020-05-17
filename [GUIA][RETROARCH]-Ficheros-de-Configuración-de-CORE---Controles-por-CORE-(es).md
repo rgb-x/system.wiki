@@ -33,6 +33,9 @@ Un ejemplo de como sería una plantilla base para ese fichero cfg:
 
 desde este archivo de configuración podemos decirle a retroarch que use, o no las resoluciones dinámicas, y podemos asignar manualmente los controles.
 
+Podemos cambiar todas las lineas que aparecen en el ejemplo menos esta:
+    #include "/opt/retroarch/configs/ra-main.cfg"
+_permite coger los otros valores por defecto de retroarch, además SIEMPRE debe ser la última línea de nuestro fichero cfg_
 
 Para orientarnos en el botón que deseamos asignar al mando veréis que cada acción tiene asignada una tecla, y a continuación un botón. La tecla nos sirve de referencia. Por ejemplo el botón **(A)**, tiene asignada la tecla **[A]** del teclado. 
 
