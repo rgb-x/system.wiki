@@ -31,6 +31,8 @@ GroovyMAME config
 
 Esta configuración se aplica a todo el sistema, existe una copia que puede editar el usuario en su propio home, se recomienda no tocar la del sistema y personalizar la del usuario.
 
+# Extras
+
 ### /opt/RGBux/bin/15khz-switchres-exec 
 Modeline generator
 
