@@ -1,3 +1,7 @@
+# DEPRECATED / SIN USO
+
+Esta configuración manual ya no es necesaria, activa la red desde RGBux, DHCP-b1
+
 ### Como recuperar la red, tras la instalación de RGBux *por @sirmagb00*
 
 En primer lugar salir de Emulation Station, normalmente es el botón start del mando , o la tecla ENTER del teclado, debemos pulsar en “**Quit EmulationStation**”. Saldremos a un escritorio, donde en la esquina inferior izquierda, tenemos un botón de inicio, lo pulsamos y abrimos un emulador de terminal, donde tecleamos lo siguiente:
