@@ -16,4 +16,4 @@ The distro should work on any ATI card with analog port (DVI-I or VGA), but thes
 
 ![imagen](https://user-images.githubusercontent.com/560310/82125229-d6a83500-97a4-11ea-8815-6b2f98b49d83.png)
 
-_green zone are card with vulkan support_
+_green zone are cards with vulkan support_
