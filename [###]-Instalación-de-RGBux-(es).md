@@ -23,7 +23,7 @@ Escogemos la opción **Install 31 Khz** o **Install 31 Khz (GPU intel - experime
 
 # Inicio de la instalación
 
-Ahora comienza el arranque del sistema, aparecerá directamente el escritorio y verás el icono de Instalar. Para iniciar la instalación, haz click en su icono y aparecerá el primer paso donde debemos seleccionar el puerto analógico que vamos a usar con RGBux:
+Ahora comienza el arranque del sistema, aparecerá directamente el escritorio y verás el icono de Instalar. Para iniciar la instalación, haz click en su icono y aparecerá el primer paso donde debemos seleccionar el puerto que vamos a usar con RGBux:
 
 ![elegir puerto](https://user-images.githubusercontent.com/51505710/62419721-7f0e6200-b687-11e9-97ce-8c269c6eed51.jpg)
 
