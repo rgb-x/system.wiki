@@ -14,7 +14,7 @@ En el arranque del PC, se puede elegir desde las opciones de boot de la placa ba
 
 ![arranque pc uefi](https://user-images.githubusercontent.com/51505710/62419693-c21c0580-b686-11e9-9797-93639d23d197.jpg)
 
-El pendrive donde tenga RGBux, es el kingston data traveler.
+El pendrive donde tengo RGBux, es el _KingstonData Traveler_.
 
 Después de seleccionarlo va a cargar el siguiente menú:
 ![menu de rgbux live](https://user-images.githubusercontent.com/51505710/62419700-00192980-b687-11e9-8034-fc4e26669f41.jpg)
