@@ -1,3 +1,5 @@
+:warning:  **Advertencia** Los Emuladores que no están instalados por defecto en la distro, no están soportados.
+
 # COMO CONFIGURAR PCSX 2 EN RGBUX
 
 Esta configuración esta basada en la ultima versión estable que es la 1.4:
