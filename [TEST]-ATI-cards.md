@@ -1,11 +1,12 @@
 The distro should work on any ATI card with analog port (DVI-I or VGA), but these cards are used on our tests:
 
 # Success
-* ATI R9 270(X)
+* ATI 9200/9250
 * ATI 4350
 * ATI 5450
-* ATI 7470
 * ATI 6870
+* ATI 7470
+* ATI R9 270(X)
 
 # Failed
 * RX 580
