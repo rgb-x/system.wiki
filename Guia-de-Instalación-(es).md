@@ -8,7 +8,7 @@
 6. [Primer Arranque](#primer-arranque)
 
 # Iniciar RGBux
-En primer lugar descargamos la [última ISO de nuestra distro](https://github.com/rgb-x/pool/releases), esta disponible desde varias plataformas, podéis elegir la que queráis. Una vez descargada la grabáis en un pendrive, ya sea con [BALENA](https://www.balena.io/etcher/), [RUFUS](https://rufus.ie/). Se puede testear la distro desde el propio Live, pero debemos realizar la instalación en el PC, usando un monitor normal de PC.
+En primer lugar descargamos la [última ISO de nuestra distro](https://github.com/rgb-x/pool/releases), esta disponible desde varias plataformas, podéis elegir la que queráis. Una vez descargada la grabáis en un pendrive, ya sea con [BALENA](https://www.balena.io/etcher/), [RUFUS](https://rufus.ie/). Se puede testear la distro desde el propio Live, pero debemos realizar la instalación en el PC, usando un monitor normal de PC y una tarjeta ATI.
 
 En el arranque del PC, se puede elegir desde las opciones de boot de la placa base, si queremos un arranque LEGACY o UEFI. Cualquiera de los dos son válidos. Yo por ejemplo voy a escoger el arranque UEFI:
 
@@ -19,7 +19,7 @@ El pendrive donde tengo RGBux, es el _KingstonData Traveler_.
 Después de seleccionarlo va a cargar el siguiente menú:
 ![menu de rgbux live](https://user-images.githubusercontent.com/51505710/62419700-00192980-b687-11e9-8034-fc4e26669f41.jpg)
 
-Escogemos la opción **Install 31 Khz** o **Install 31 Khz (GPU intel - experimental)**. 
+Escogemos la opción **Install 31 Khz** o **Install 31 Khz (GPU intel - experimental)**, esta última sin soporte ya que está en estado experimental.
 
 # Inicio de la instalación
 
