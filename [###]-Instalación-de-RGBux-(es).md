@@ -26,8 +26,9 @@ Escogemos la opción **Install 31 Khz** o **Install 31 Khz (GPU intel - experime
 Ahora comienza el arranque del sistema, aparecerá directamente el escritorio y verás el icono de Instalar. Para iniciar la instalación, haz click en su icono y aparecerá el primer paso donde debemos seleccionar el puerto que vamos a usar con RGBux:
 
 ![elegir puerto](https://user-images.githubusercontent.com/51505710/62419721-7f0e6200-b687-11e9-97ce-8c269c6eed51.jpg)
+_En el ejemplo, se selecciona el puerto DVI-I, que se encuentra desconectado, en la imagen se ve el puerto que se encuentra conectado que es el HDMI._
 
-En el ejemplo, se selecciona el puerto DVI -I, que se encuentra desconectado, en la imagen se ve el puerto que se encuentra conectado que es el HDMI. Puede ocurrir que tu tarjeta tenga varios puertos que sea VGA/DVI/DP y no sepas cual exactamente es el que quisieras usar, entonces mi recomendación es que realices la instalación directamente en el puerto que vaya a usar, así no tendrás dudas :+1: 
+Puede ocurrir que tu tarjeta tenga varios puertos que sea VGA/DVI/DP y no sepas cual exactamente es el que quisieras usar, entonces mi recomendación es que realices la instalación directamente en el puerto que vaya a usar, así no tendrás dudas :+1: 
 
 Por tanto simplemente selecciona el puerto que deseas y verás una pantalla que te confirma el puerto seleccionado:
 ![puerto seleccionado](https://user-images.githubusercontent.com/51505710/62419734-d6accd80-b687-11e9-82dc-bafda3ef6b31.jpg)
