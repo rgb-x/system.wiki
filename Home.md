@@ -4,18 +4,34 @@ Welcome to RGBux documentation.
 
 # RGBux PATHS
 
-### /opt/sytems (GAMES/ROMS)
+## /opt/sytems 
+### SMB: rgbux-systems
+GAMES / ROMS
 
-### /etc/emulationstation/es_systems.cfg (EmulationStation Config)
+## /etc/emulationstation/es_systems.cfg 
+### SMB: rgbux-emulationstation
 
-_Aquí podemos configurar el emulador o core con el que van a ser lanzados, los juegos las extensiones de archivo a buscar, como se va a nombrar el  sistema dentro de ES._
+EmulationStation Config
 
-### /usr/games = Some emulator binaries (PS2/PSP).
+Aquí podemos configurar el emulador o core con el que van a ser lanzados, los juegos las extensiones de archivo a buscar, como se va a nombrar el  sistema dentro de ES. **Tocar con precaución**
 
-### /opt/retroarch/configs/cores/ (retroarch core config)
+## /opt/retroarch/configs/cores/ 
+### SMB: rgbux-ra
+Retroarch core config
 
-_Aquí podemos editar la configuración de cada core de forma individualizada._
+Aquí podemos editar la configuración de cada core de forma individualizada ([ver tutorial](https://github.com/rgb-x/system/wiki/%5BGUIA%5D-Controles-y-Configuraci%C3%B3n-por-CORE-(es)))
 
-### /opt/RGBux/bin/15khz-switchres-exec (modeline generator)
+## /home/arcade/
+### SMB: rgbux-user
+User saves/hiscore and config
 
-_Este es la ubicación del generador de modelines de  RGBuX, nos sirve para poder generar modelines en tiempo real. Muy útil para lanzar juegos de wine, por ejemplo._
+## /etc/mame/mame.ini
+## /home/arcade/.mame/mame.ini
+GroovyMAME config
+
+Esta configuración se aplica a todo el sistema, existe una copia que puede editar el usuario en su propio home, se recomienda no tocar la del sistema y personalizar la del usuario.
+
+### /opt/RGBux/bin/15khz-switchres-exec 
+Modeline generator
+
+_Este es la ubicación del generador de modelines de  RGBux, nos sirve para poder generar modelines al vuelo. Muy útil para lanzar juegos de wine, por ejemplo._
