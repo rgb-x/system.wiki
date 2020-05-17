@@ -1,5 +1,5 @@
 # DEPRECATED / SIN USO
-Ya se pueden configurar las particiones desde el propio instalador esto proceso ya no es necesario :+1: 
+Ya se pueden configurar las particiones desde el propio instalador este proceso ya no es necesario :+1: 
 
 # Tutorial
 Si disponemos de un disco mayor de 2 tb, debemos preparar las particiones del disco, para ellos vamos a usar gparted live o cualquier live de ubuntu e iniciar *gparted* desde el escritorio.
