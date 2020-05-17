@@ -1,4 +1,4 @@
-# Creación de un sistema de monitoreo del PC con Glances
+# Creación de un sistema de monitoreo del PC con Glances (temperaturas, uso, procesos...)
 
 Pasos a seguir:
 * Instalar Glances:`sudo apt-get install glances`
