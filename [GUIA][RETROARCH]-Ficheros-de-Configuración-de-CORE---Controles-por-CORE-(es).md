@@ -1,3 +1,5 @@
+Para configurar un core en concreto, por que quieras cambiarle su modo de vídeo o personalizar los controles para ese core, se usan ficheros de configuración que nos permiten esta tarea.
+
 Se debe crear un archivo .cfg que se tiene que copiar en la carpeta:  **/opt/retroarch/configs/cores**
 para por ejemplo **pcsx_rearmed_libretro.so**, el archivo se llamaria: **pcsx_rearmed_libretro.cfg**
 
