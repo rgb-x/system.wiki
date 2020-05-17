@@ -2,7 +2,7 @@
 
 ## Fallos
 * Necesita una configuración custom para que detecte correctamente sus salidas de video (fixed #rc6).
-* XORG: todas las resoluciones menores de 600 píxels de ancho no están soportadas, la mínima que soporta es 600x240@60 y vibra mucho la imagen. Inestable. Minimo estable 624x240@60 o super-resoluciones.
+* XORG: todas las resoluciones menores de 600 píxels de ancho no están soportadas, la mínima que soporta es 600x240@60 y vibra mucho la imagen. Inestable. Minimo estable 624x240@60 o super-resoluciones. Es una pena.
 
 ## Testeado correctamente
 * Instalación: Correcta desde #rc5, pero necesita un flag especial en el boot para activarse (fixed #rc6).
