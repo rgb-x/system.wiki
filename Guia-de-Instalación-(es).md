@@ -1,3 +1,12 @@
+# Contenidos
+
+1. [Iniciar RGBux](#iniciar-rgbux)
+2. [Inicio de la instalación](#inicio-de-la-instalación)
+3. [Almacenamiento](#almacenamiento)
+4. [Últimos pasos](#últimos-pasos)
+5. [Finalizando la Instalación](#finalizando-la-instalación)
+6. [Primer Arranque](#primer-arranque)
+
 # Iniciar RGBux
 En primer lugar descargamos la [última ISO de nuestra distro](https://github.com/rgb-x/pool/releases), esta disponible desde varias plataformas, podéis elegir la que queráis. Una vez descargada la grabáis en un pendrive, ya sea con [BALENA](https://www.balena.io/etcher/), [RUFUS](https://rufus.ie/). Se puede testear la distro desde el propio Live, pero debemos realizar la instalación en el PC, usando un monitor normal de PC.
 
