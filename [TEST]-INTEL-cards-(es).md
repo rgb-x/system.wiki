@@ -1,9 +1,9 @@
 # intel - KMS
 
-# Success
-* i3 6xxx - HD 5xx
+# Success :+1: 
+* i3 6100 - HD 530
 
-# Failed
+# Failed :-1: 
 * i3 3470 - HD 2500 (PLL Error)
 
 ## Fallos
