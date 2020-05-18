@@ -4,7 +4,7 @@
 * i3 6100 - HD 530
 
 # Failed :-1: 
-* i3 3470 - HD 2500 (XORG/KMS PLL Error - no image after xfinder)
+* i3 3470 - HD 2500 (XORG/KMS PLL Error => no image after xfinder)
 
 ## Fallos
 * Necesita una configuración custom para que detecte correctamente sus salidas de video (fixed #rc6).
