@@ -1,4 +1,4 @@
-#RGBux changes
+# RGBux changes
 
 * Allow directory override from args.
 * use 15Khz_desktop custom modeline.
