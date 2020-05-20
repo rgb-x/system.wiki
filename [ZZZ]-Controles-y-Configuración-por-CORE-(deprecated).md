@@ -1,3 +1,12 @@
+# DEPRECATED / SIN USO
+
+Esta configuración manual ya no es necesaria, configura tu mando desde rgbux => software => run-menu, entras en input y configura tu mando y guardalo como autoconfig "Save Autoconfig ... ". ¡Ya lo tienes configurado! Si quieres cambiar algún botón para un core en concreto: Pulsa F1 durante la emulación de ese core y ve a controles cambialo y guarda la config para ese core.
+
+
+:warning: A partir de aquí la información está desactualizada
+
+----
+
 Para configurar un core en concreto, por que quieras cambiarle su modo de vídeo o personalizar los controles para SOLO ese core, se usan ficheros de configuración que nos permiten esta tarea.
 
 Debemos crear un archivo .cfg y copiarlo a la carpeta:  **/opt/retroarch/configs/cores** 
