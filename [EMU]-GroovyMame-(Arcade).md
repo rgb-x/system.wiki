@@ -10,4 +10,4 @@
 * nlaudio: apply new code from mame221~git (d_skywalk)
 * Other custom MAME video/audio fixes (fx-mame, haynor, d_skywalk, ...)
 
-[diff](https://github.com/rgb-x/system/blob/master/diffs/rgbux-patch-mame.diff)
+[rgbux diff](https://github.com/rgb-x/system/blob/master/diffs/rgbux-patch-mame.diff)
