@@ -1,5 +1,5 @@
 # RGBux Supermodel changes
 
-fixed fullscreen mode
+fixed fullscreen mode & cross-build
 
 sources: 
