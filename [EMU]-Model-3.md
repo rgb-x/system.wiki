@@ -2,4 +2,4 @@
 
 fixed fullscreen mode & cross-build
 
-sources: 
+[rgbux diff](https://github.com/rgb-x/system/blob/master/diffs/rgbux-patch-model3.diff)
