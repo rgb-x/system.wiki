@@ -1,3 +1,5 @@
+Whole system was created from previous works on RGBubuntu, CRTpi and AGES.
+
 # GroovyMame (arcade)
 
 * no-nag patch.
