@@ -1,7 +1,8 @@
 # intel - KMS
 
 # Success :+1: 
-* i3 6100 - HD 530
+* i3 6100 - HD 530 (stable until 624x240@60)
+* i5 4570T - HD 4600 (stable until 600x224@60)
 
 # Failed :-1: 
 * i3 3470 - HD 2500 (XORG/KMS PLL Error => no image after xfinder)
