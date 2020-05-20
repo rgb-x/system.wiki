@@ -32,3 +32,9 @@ fixed fullscreen mode & cross-build
 
 [rgbux diff](https://github.com/rgb-x/system/blob/master/diffs/rgbux-patch-retroarch.diff)
 
+# kernel 4.15 patch
+patches from https://github.com/TiBeN/15khz-arcade-pkg/
+
+# EmulationStation changes
+EmulationStation FCAMOD from https://github.com/fabricecaruso/EmulationStation/
+
