@@ -1,4 +1,4 @@
-# :yellow_circle: nvidia - nouveau :factory_worker: 
+# :large_blue_circle: nvidia - nouveau :factory_worker: 
 
 ## Fallos
 
