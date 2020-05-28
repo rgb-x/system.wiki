@@ -11,7 +11,7 @@
 - XORG: Usa los puertos con el mismo nombre que KMS.
 - GMAME: Funciona el super_width: 3840x0 pero no parece necesario usarlo.
 
-# nvidia - official :-1: 
+# :warning: nvidia - official :-1: 
 
 `415.27-0ubuntu0~gpu18.04.2`
 
