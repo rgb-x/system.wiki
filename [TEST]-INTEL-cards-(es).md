@@ -1,4 +1,4 @@
-# intel - KMS
+# :large_blue_circle: intel - KMS :factory_worker: 
 
 # Success :+1: 
 * i3 6100 - HD 530 (stable until 624x240@60)
