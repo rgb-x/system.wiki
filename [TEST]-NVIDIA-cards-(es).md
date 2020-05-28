@@ -2,7 +2,7 @@
 
 ## Fallos
 
-- No se detectan los puertos correctamente al inicio.
+- No se detectan los puertos correctamente al inicio (fixed on rc7)
 - El restore no funciona por el problema del puerto, pero si lo fuerzas en /etc/RGBux/system.conf, funciona perfecto.
 - XORG: todas las resoluciones 3xx fallan, curiosamente 256x192 y mas resoluciones pequeñas funcionan. Hay que poner resoluciones a partir de 412 pixels horizontales y activar dynamic en RA. Esto es un problema para los juegos/wine que usan nativamente 320x240 que deben ir entrelazados a 640x480.
 
