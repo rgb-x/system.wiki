@@ -1,4 +1,4 @@
-# :green_circle:  radeon/amdgpu :1st_place_medal: 
+# :green_circle: ATI radeon/amdgpu :1st_place_medal: 
 
 The distro should work on any ATI card with analog port (DVI-I or VGA), but these cards are used on our tests:
 
