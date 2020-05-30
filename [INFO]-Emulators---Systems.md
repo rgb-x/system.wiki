@@ -14,6 +14,54 @@ Si quieres añadir nuevos emuladores o sistemas es tan sencillo como editar el f
 
 :warning: **_Comprueba que tus extensiones están en minúscula para evitar posibles problemas_**
 
+# Systems
+- [3DO (RA)](#3do-ra)
+- [Atari-2600 (RA)](#atari-2600-ra)
+- [Atari-7800 (RA)](#atari-7800-ra)
+- [Atari-Jaguar (RA)](#atari-jaguar-ra)
+- [Amiga (RA)](#amiga-ra)
+- [Amstrad CPC (RA)](#amstrad-cpc-ra)
+- [Arcade PC (wine) :factory_worker:](#arcade-pc-wine-factory_worker)
+- [Atomiswave / Naomi (RA/Standalone) :red_circle:](#atomiswave--naomi-rastandalone-red_circle)
+- [Commodore 64 (RA)](#commodore-64-ra)
+- [Colecovision (RA)](#colecovision-ra)
+- [Daphne (Standalone)](#daphne-standalone)
+- [Gameandwatch (RA)](#gameandwatch-ra)
+- [Mame / CPS / NEOGEO / CLASSICS (groovymame/RA)](#mame--cps--neogeo--classics-groovymamera)
+- [HBmame (groovymame) :factory_worker:](#hbmame-groovymame-factory_worker)
+- [Model 2 (wine) :factory_worker:](#model-2-wine-factory_worker)
+- [Model 3 (Standalone)](#model-3-standalone)
+- [MSX (RA)](#msx-ra)
+- [Neogeo CD (RA)](#neogeo-cd-ra)
+- [Neogeo Pocket Color (RA) :factory_worker:](#neogeo-pocket-color-ra-factory_worker)
+- [Nintendo 3DS (RA) :factory_worker:](#nintendo-3ds-ra-factory_worker)
+- [Nintendo DS (RA) :factory_worker:](#nintendo-ds-ra-factory_worker)
+- [Nintendo Gamecube / Wii (RA/Standalone)](#nintendo-gamecube--wii-rastandalone)
+- [Nintendo GBA (RA)](#nintendo-gba-ra)
+- [Nintendo GB / Color (RA) :factory_worker:](#nintendo-gb--color-ra-factory_worker)
+- [Nintendo 64 (RA)](#nintendo-64-ra)
+- [Nintendo Entertainment System - NES (RA)](#nintendo-entertainment-system---nes-ra)
+- [Super Nintendo - SNES / SNES MSU1 (RA)](#super-nintendo---snes--snes-msu1-ra)
+- [OpenBOR  (openbor) :factory_worker:](#openbor--openbor-factory_worker)
+- [PC Engine / PC Engine CD (RA)](#pc-engine--pc-engine-cd-ra)
+- [Playstation (RA)](#playstation-ra)
+- [Playstation 2 (Standalone)](#playstation-2-standalone)
+- [Playstation Portable (Standalone)](#playstation-portable-standalone)
+- [Sega 32X (RA)](#sega-32x-ra)
+- [Sega Mega CD (RA)](#sega-mega-cd-ra)
+- [Sega Dreamcast - DC (Standalone)](#sega-dreamcast---dc-standalone)
+- [Sega GameGear - GG (RA)](#sega-gamegear---gg-ra)
+- [Sega Master System - SMS (RA)](#sega-master-system---sms-ra)
+- [Sega Mega Drive / Genesis - MD (RA)](#sega-mega-drive--genesis---md-ra)
+- [Sega Saturn (RA)](#sega-saturn-ra)
+- [Sega SG1000 (RA) :factory_worker:](#sega-sg1000-ra)
+- [Vectrex (RA) :factory_worker:](#vectrex-ra)
+- [WonderSwan / Color (RA) :factory_worker:](#wonderswan--color-ra)
+- [x68000 (RA)](#x68000-ra)
+- [ZX Spectrum (RA)](#zx-spectrum-ra)
+
+
+
 ## 3DO (RA)
 * Core: 4do_libretro 
 * ROMS: .bin .cue .chd
@@ -171,9 +219,9 @@ Si quieres añadir nuevos emuladores o sistemas es tan sencillo como editar el f
 * Cores: mednafen_saturn_libretro, kronos_libretro
 * ROMS: .cue .m3u .chd
 
-## Sega SG1000 (RA)
-## Vectrex (RA)
-## WonderSwan / Color (RA)
+## Sega SG1000 (RA) :factory_worker:
+## Vectrex (RA) :factory_worker:
+## WonderSwan / Color (RA) :factory_worker:
 * WIP (RC7)
 
 ## x68000 (RA)
