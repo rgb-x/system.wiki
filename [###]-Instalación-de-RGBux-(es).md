@@ -63,7 +63,7 @@ Tras crear las particiones quedaría algo así:
 
 Si queréis guardar configuraciones/saves (home) y roms (/opt/systems) en otras particiones, para evitar borrarlas si quieres reinstalar o actualizar (en un futuro :wink:). Podéis hacer particiones separadas para estos directorios (en linux no hay unidades de disco separadas todo puede ser parte del sistema).
 
-A modo de ejemplo avanzado _sirmagb_ compartió unas fotos de cómo el particionó su sistema:
+A modo de ejemplo avanzado _sirmagb_ compartió unas fotos de cómo él particionó su sistema:
 ![particiones del disco estado inicial](https://user-images.githubusercontent.com/51505710/62419773-c5b08c00-b688-11e9-90c0-154bea1a146c.jpg)
 
 Repasemos las diferentes particiones:
