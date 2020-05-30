@@ -103,13 +103,15 @@ Apagamos el Pc, desconectamos nuestro monitor de PC o el que usemos para la inst
 
 # Primer Arranque
 
-La primera vez que inicies RGBux, aparecerá nuestro *xfinder* su labor es encontrar el puerto correcto para que los emuladores usen correctamente tu gráfica. El proceso es semi-automático simplemente debes poner el número que apacerá en pantalla cuando el test consiga encontrarla, sé paciente y ve pulsando ENTER entre cada uno de los tests cada vez que te lo requiera.
+La primera vez que inicies RGBux, aparecerá nuestro *xfinder* su labor es encontrar el puerto correcto para que los emuladores usen correctamente tu gráfica.
 
 ![imagen](https://user-images.githubusercontent.com/560310/83330192-c789b280-a28d-11ea-96f3-7aa3a88d1d9f.png)
+
+El proceso es semi-automático simplemente debes poner el número que apacerá en pantalla cuando el test consiga encontrarla, sé paciente y ve pulsando ENTER entre cada uno de los tests cada vez que te lo requiera.
 
 ![imagen](https://user-images.githubusercontent.com/560310/83330243-0b7cb780-a28e-11ea-8414-6ce1d31c1417.png)
 
 Una vez el haya finalizado RGBux está lista para ser usada. ¡¡DISFRUTALA!!
 
 * [ROMS y EMULADORES](https://github.com/rgb-x/system/wiki/%5BINFO%5D-Emulators---Systems)
-* [RA - Configuracion de Controles](https://github.com/rgb-x/system/wiki/%5BRA%5D-Configuraci%C3%B3n-de-controles)
+* [RA - Configuración de Controles](https://github.com/rgb-x/system/wiki/%5BRA%5D-Configuraci%C3%B3n-de-controles)
