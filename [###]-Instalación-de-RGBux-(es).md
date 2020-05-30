@@ -106,3 +106,5 @@ Apagamos el Pc, desconectamos nuestro monitor de PC o el que usemos para la inst
 La primera vez que inicies RGBux, aparecerá nuestro *xfinder* su labor es encontrar el puerto correcto para que los emuladores usen correctamente tu gráfica. El proceso es semi-automático simplemente debes poner el número que apacerá en pantalla cuando el test consiga encontrarla, sé paciente y ve pulsando ENTER entre cada uno de los tests cada vez que te lo requiera.
 
 Una vez el haya finalizado RGBux está lista para ser usada. ¡¡DISFRUTALA!!
+
+* [ROMS y EMULADORES](https://github.com/rgb-x/system/wiki/%5BINFO%5D-Emulators---Systems)
