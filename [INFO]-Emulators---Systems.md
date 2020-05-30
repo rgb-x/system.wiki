@@ -126,6 +126,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 # Playstation 2 (Standalone)
 * Requieres install: RGBux / installers / PS2
 * ROMS: .iso .cue .bin .mds
+* Guide: https://github.com/rgb-x/system/wiki/%5BGUIA%5D-Configuracion-de-PCSX2-con-RGBUX-(es)
 
 # Playstation Portable (Standalone)
 * PATH: /opt/ppsspp/PPSSPPSDL
