@@ -108,3 +108,4 @@ La primera vez que inicies RGBux, aparecerá nuestro *xfinder* su labor es encon
 Una vez el haya finalizado RGBux está lista para ser usada. ¡¡DISFRUTALA!!
 
 * [ROMS y EMULADORES](https://github.com/rgb-x/system/wiki/%5BINFO%5D-Emulators---Systems)
+* [RA - Configuracion de Controles](https://github.com/rgb-x/system/wiki/%5BRA%5D-Configuraci%C3%B3n-de-controles)
