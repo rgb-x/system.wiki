@@ -3,6 +3,7 @@ Welcome to RGBux documentation.
 # Install RGBux
 
 ### [Install Guide (Spanish) ](https://github.com/rgb-x/system/wiki/%5B%23%23%23%5D-Instalaci%C3%B3n-de-RGBux-(es))
+### [Emulators Info](https://github.com/rgb-x/system/wiki/%5BINFO%5D-Emulators---Systems)
 
 # PATHS
 
