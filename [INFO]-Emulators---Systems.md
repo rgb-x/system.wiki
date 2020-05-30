@@ -25,14 +25,15 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * ROMS: .dsk .zip
 * cap32_libretro.cfg: to force use native video (crt_switch_resolution_super = "0")
 
-# Arcade PC (wine)
+# Arcade PC (wine) :factory_worker: 
 * WIP (RC7)
 * ROMS: .sh
 
-# Atomiswave / Naomi (RA/Standalone)
+# Atomiswave / Naomi (RA/Standalone) :red_circle: 
 * Core: Flycast (unstable some random freezes)
 * Standalone: /opt/flycast/flycast.rgbux (unstable too but with little optimizations)
 * ROMS: .lst .zip .7z
+* flycast_libretro.cfg: using recomended video_driver "glcore", if you get a black screen (your card do not supports OpenGL +3) change to "gl".
 
 # Commodore 64 (RA)
 * Core: vice_x64sc_libretro
@@ -53,10 +54,10 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 # Mame / CPS / NEOGEO / CLASSICS (groovymame/RA)
 * See [MAME]
 
-# HBmame (groovymame)
+# HBmame (groovymame) :factory_worker: 
 * WIP (RC7)
 
-# Model 2 (wine)
+# Model 2 (wine) :factory_worker: 
 * WIP (RC7)
 
 # Model 3 (supermodel custom)
@@ -72,9 +73,9 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * Core: neocd_libretro
 * ROMS: .chd .cue
 
-# Neogeo Pocket Color (RA)
-# Nintendo 3DS (RA)
-# Nintendo DS (RA)
+# Neogeo Pocket Color (RA) :factory_worker: 
+# Nintendo 3DS (RA) :factory_worker: 
+# Nintendo DS (RA) :factory_worker: 
 * WIP (RC7)
 
 # Nintendo Gamecube / Wii (RA/Standalone)
@@ -87,7 +88,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * Core: mgba_libretro
 * Roms: .zip
 
-# Nintendo GB Color (RA)
+# Nintendo GB / Color (RA) :factory_worker: 
 * WIP (RC7)
 
 # Nintendo 64 (RA)
@@ -102,7 +103,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * Cores: snes9x_libretro, bsnes_mercury_performance_libretro, bsnes_mercury_accuracy_libretro, snes9x2005_plus_libretro, mesen-s_libretro
 * ROMS: .zip .smc .sfc
 
-# OpenBOR  (openbor)
+# OpenBOR  (openbor) :factory_worker: 
 * WIP (RC7)
 
 # PC Engine / PC Engine CD (RA)
