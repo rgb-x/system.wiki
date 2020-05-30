@@ -1,6 +1,6 @@
 # English
 
-Add new systems/cores/paths: SAMBA (rgbux-emulationstation) and edit es_systems.cfg
+Add new systems/cores/paths: SAMBA (rgbux-emulationstation) and edit `es_systems.cfg`
 
 * All **Standalone** emulators could be need configure on Desktop: **Quit EmulationStation** and desktop starts...
 
@@ -8,8 +8,11 @@ Add new systems/cores/paths: SAMBA (rgbux-emulationstation) and edit es_systems.
 
 # Spanish
 
-Si quieres añadir nuevos emuladores o sistemas es tan sencillo como editar el fichero es_systems.cfg desde la carpeta remota de **rgbux-emulationstation** y añadir el nuevo path a **rgbux-systems**
+Si quieres añadir nuevos emuladores o sistemas es tan sencillo como editar el fichero `es_systems.cfg` desde la carpeta remota de **rgbux-emulationstation** y añadir el nuevo path a **rgbux-systems**
 
+* Los emuladores **Standalone** (independientes de RA) pueden necesitar que se configuren sus opciones o controles independientemente. Pulsa en **Quit EmulationStation** y el escritorio se iniciará...
+
+:warning: **_comprueba que tus extensiones están en minúscula para evitar posibles problemas_**
 
 # 3DO (RA)
 * Core: 4do_libretro 
