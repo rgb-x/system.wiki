@@ -2,7 +2,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 
 * All standalone emualtor could be need configure on Desktop: **Quit EmulationStation** and desktop starts...
 
-:warning: **_Please check the extension of all your roms are in lowercase to avoid problems_**
+:warning: **_Please check the extension of all your roms are in LOWERCASE to avoid problems_**
 
 # 3DO (RA)
 * Core: 4do_libretro 
