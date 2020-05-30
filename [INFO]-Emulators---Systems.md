@@ -1,5 +1,8 @@
 Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 
+* All standalone emualtor could be need configure on Desktop: Just QUIT EmulationStation and desktop starts...
+* Please check the extension of all your roms is lowercase.
+
 # 3DO (RA)
 * Core: 4do_libretro 
 * ROMS: .bin .cue .chd
@@ -52,7 +55,11 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * ROMS: .mgw
 
 # Mame / CPS / NEOGEO / CLASSICS (groovymame/RA)
-* See [MAME]
+* PATH: /opt/groovymame/mame64
+* Configs: /home/arcade/.mame
+* Saves: /home/arcade/Saves/mame
+* default-ra version: mame2010 (change in his launcher: /opt/RGBux/frontend/launchers/run_lr-mame.sh)
+* Multilayer GR/RA: if you want just some roms working with RA, place an empty file with romname on roms and copy the ra-rom-version on /opt/systems/mame/mame2010. Ex: place fantjour.zip (empty file) on /opt/systems/mame/roms, place fantjour.zip (mame2010 version) on /opt/systems/mame/mame2010 in EmulationStation press [SELECT] and configure this rom to run with his launcher run_lr-mame.sh
 
 # HBmame (groovymame) :factory_worker: 
 * WIP (RC7)
@@ -102,17 +109,66 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 # Super Nintendo - SNES / SNES MSU1 (RA)
 * Cores: snes9x_libretro, bsnes_mercury_performance_libretro, bsnes_mercury_accuracy_libretro, snes9x2005_plus_libretro, mesen-s_libretro
 * ROMS: .zip .smc .sfc
+* bsnes_*_libretro.cfg: to force use a TV compatible 1920x super-resolution (crt_switch_resolution_super = "1920")
 
 # OpenBOR  (openbor) :factory_worker: 
 * WIP (RC7)
 
 # PC Engine / PC Engine CD (RA)
 * Core: mednafen_pce_libretro
-* .zip .chd
+* ROMS: .zip .chd
+
+# Playstation (RA)
+* Cores: pcsx_rearmed_libretro, mednafen_psx_libretro, mednafen_psx_hw_libretro
+* ROMS: .cue .bin .pbp .iso .chd
 
 # Playstation 2 (pcsx2)
 * Requieres install: RGBux / installers
 * ROMS: .iso .cue .bin .mds
 
+# Playstation Portable (ppsspp)
+* PATH: /opt/ppsspp/PPSSPPSDL
+* ROMS: .iso .cso
 
-# Dreamcast
+# Sega 32X (RA)
+* Core: picodrive_libretro
+* ROMS: .zip .32x
+
+# Sega Mega CD (RA)
+* Cores: genesis_plus_gx_libretro, picodrive_libretro
+* ROMS: .chd .cue
+
+# Sega Dreamcast - DC (redream)
+* PATH: /opt/redream/redream
+* Config: /opt/redream/redream.cfg
+* ROMS: .zip .cdi .gdi .chd
+
+# Sega GameGear - GG (RA)
+* Cores: genesis_plus_gx_libretro, picodrive_libretro, gearsystem_libretro
+* ROMS: .zip .gg
+
+# Sega Master System - SMS (RA)
+* Core: genesis_plus_gx_libretro
+* ROMS: .zip .sms
+
+# Sega Mega Drive / Genesis - MD (RA)
+* Cores: genesis_plus_gx_libretro, picodrive_libretro
+* ROMS: .zip .bin .md
+
+# Sega Saturn (RA)
+* Cores: mednafen_saturn_libretro, kronos_libretro
+* ROMS: .cue .m3u .chd
+
+# Sega SG1000 (RA)
+# Vectrex (RA)
+# WonderSwan / Color (RA)
+* WIP (RC7)
+
+# x68000 (RA)
+* Core: px68k_libretro
+* ROMS: .zip .7z .dim
+* px68k_libretro.cfg: forced native resolution but some games still fail. WIP (RC7)
+
+# ZX Spectrum (RA)
+* Core: fuse_libretro
+* ROMS: .z80 .tap .tzx
