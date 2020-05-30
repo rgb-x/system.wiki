@@ -2,7 +2,7 @@
 
 Add new systems/cores/paths: SAMBA (rgbux-emulationstation) and edit `es_systems.cfg`
 
-* All **Standalone** emulators could be need configure on Desktop: **Quit EmulationStation** and desktop starts...
+* The **Standalone** emulators could be need configure on Desktop: **Quit EmulationStation** and desktop starts...
 
 :warning: **_Please check the extension of all your roms are in LOWERCASE to avoid problems_**
 
