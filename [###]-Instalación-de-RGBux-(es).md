@@ -111,7 +111,7 @@ El proceso es semi-automático simplemente debes poner el número que apacerá e
 
 ![imagen](https://user-images.githubusercontent.com/560310/83330243-0b7cb780-a28e-11ea-8414-6ce1d31c1417.png)
 
-Una vez el haya finalizado RGBux está lista para ser usada. ¡¡DISFRUTALA!!
+Una vez el haya finalizado RGBux está lista para ser usada. ¡¡DISFRÚTALA!!
 
 * [ROMS y EMULADORES](https://github.com/rgb-x/system/wiki/%5BINFO%5D-Emulators---Systems)
 * [RA - Configuración de Controles](https://github.com/rgb-x/system/wiki/%5BRA%5D-Configuraci%C3%B3n-de-controles)
