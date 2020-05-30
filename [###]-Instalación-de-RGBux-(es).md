@@ -8,44 +8,62 @@
 6. [Primer Arranque](#primer-arranque)
 
 # Iniciar RGBux
-En primer lugar descargamos la [última ISO de nuestra distro](https://github.com/rgb-x/pool/releases), esta disponible desde varias plataformas, podéis elegir la que queráis. Una vez descargada la grabáis en un pendrive, ya sea con [BALENA](https://www.balena.io/etcher/), [RUFUS](https://rufus.ie/). Se puede testear la distro desde el propio Live, pero debemos realizar la instalación en el PC: usando un monitor normal de PC y una tarjeta ATI. **Importante las tarjetas NVIDIA no funcionarán correctamente ([ver tests](https://github.com/rgb-x/system/wiki/%5BTEST%5D-NVIDIA-cards-(es))) y las INTEL no tienen soporte ([ver tests](https://github.com/rgb-x/system/wiki/%5BTEST%5D-INTEL-cards-(es))).**
+En primer lugar descargamos la [última ISO de nuestra distro](https://github.com/rgb-x/pool/releases), esta disponible desde varias plataformas, podéis elegir la que queráis. Una vez descargada la grabáis en un pendrive, ya sea con [BALENA](https://www.balena.io/etcher/), [RUFUS](https://rufus.ie/). Se puede testear la distro desde el propio Live, pero debemos realizar la instalación en el PC: usando un monitor normal de PC y una tarjeta ATI. **Importante las tarjetas NVIDIA ([ver tests](https://github.com/rgb-x/system/wiki/%5BTEST%5D-NVIDIA-cards-(es))) y las INTEL no tienen soporte ([ver tests](https://github.com/rgb-x/system/wiki/%5BTEST%5D-INTEL-cards-(es))) pero parecen perfectamente funcionales si las configuras correctamente.**
 
 En el arranque del PC, se puede elegir desde las opciones de boot de la placa base, si queremos un arranque LEGACY o UEFI. Cualquiera de los dos son válidos. Yo por ejemplo voy a escoger el arranque UEFI:
 
-![arranque pc uefi](https://user-images.githubusercontent.com/51505710/62419693-c21c0580-b686-11e9-9797-93639d23d197.jpg)
+![arranque pc uefi](https://user-images.githubusercontent.com/560310/83324162-91cfd400-a263-11ea-9053-92a9447fa64d.png)
 
 El pendrive donde tengo RGBux, es el _KingstonData Traveler_.
 
 Después de seleccionarlo va a cargar el siguiente menú:
-![menu de rgbux live](https://user-images.githubusercontent.com/51505710/62419700-00192980-b687-11e9-8034-fc4e26669f41.jpg)
+![menu de rgbux live](https://user-images.githubusercontent.com/560310/83324133-5d5c1800-a263-11ea-8918-e2ace10b7f16.png)
 
-Escogemos la opción **Install 31 Khz** o **Install 31 Khz (GPU intel - experimental)**, esta última sin soporte ya que está en estado experimental.
+Escogemos la opción **Install 31 Khz** / **Install 31 Khz (GPU nvidia - experimental)** o **Install 31 Khz (GPU intel - experimental)**, estas últimas sin soporte ya que está en estado experimental.
 
 # Inicio de la instalación
 
 Ahora comienza el arranque del sistema, aparecerá directamente el escritorio y verás el icono de Instalar. Para iniciar la instalación, haz click en su icono y aparecerá el primer paso donde debemos seleccionar el puerto que vamos a usar con RGBux:
 
-![elegir puerto](https://user-images.githubusercontent.com/51505710/62419721-7f0e6200-b687-11e9-97ce-8c269c6eed51.jpg)
+![elegir puerto](https://user-images.githubusercontent.com/560310/83324171-aa3fee80-a263-11ea-98de-f9e6a1d6d2c8.png)
+
 _En el ejemplo, se selecciona el puerto DVI-I, que se encuentra desconectado, en la imagen se ve el puerto que se encuentra conectado que es el HDMI._
 
 Puede ocurrir que tu tarjeta tenga varios puertos que sean VGA/DVI/DP y no sepas cual exactamente es el que quisieras usar, entonces mi recomendación es que realices la instalación directamente en el puerto que vayas a usar, así no tendrás dudas :+1: 
 
 Por tanto simplemente selecciona el puerto que deseas y verás una pantalla que te confirma el puerto seleccionado:
-![puerto seleccionado](https://user-images.githubusercontent.com/51505710/62419734-d6accd80-b687-11e9-82dc-bafda3ef6b31.jpg)
 
-Al pulsar en OK, nos configura el puerto y pulsad de nuevo OK.
-![puerto configurado](https://user-images.githubusercontent.com/51505710/62419737-f04e1500-b687-11e9-9e0a-5586c3c45fba.jpg)
+![puerto seleccionado](https://user-images.githubusercontent.com/560310/83324216-0c005880-a264-11ea-8ffd-5895954ad027.png)
+
+
+Al pulsar en OK, nos configura el puerto para nuestro tipo de tarjeta (entre paréntesis), pulsad de nuevo OK para continuar.
+
+![puerto configurado](https://user-images.githubusercontent.com/560310/83324192-c6dc2680-a263-11ea-86d9-339f9df0af63.png)
 
 Ahora veréis esta pantalla donde debéis pulsar en **Instalar sistema**:
-![introducir contraseñas](https://user-images.githubusercontent.com/51505710/62419743-0f4ca700-b688-11e9-903a-42c157680e58.jpg)
-![introducir contraseñas 3](https://user-images.githubusercontent.com/51505710/62419749-3c995500-b688-11e9-82e3-ca9047c1d161.jpg)
+![introducir contraseñas](https://user-images.githubusercontent.com/560310/83324254-4669f580-a264-11ea-9f0f-fac9e86fe895.png)
+![introducir contraseñas 3](https://user-images.githubusercontent.com/560310/83324262-58e42f00-a264-11ea-8f6c-4f89bf4c41f6.png)
 Nos pregunta por las contraseñas que vamos a utilizar, podéis poner las que queráis.
 
 # Almacenamiento
 
-En el siguiente paso debemos configurar nuestro disco duro. Si habéis iniciado el pendrive usando UEFI requerirá que créeis una partición EFI para el arranque del sistema, si no podéis simplemente crear las particiones normalmente, hay [una guía de como hacer las particiones aquí](https://github.com/rgb-x/system/issues/12#issue-476491788), pero no necesitáis tantas particiones si no queréis complicaros con tener el arraque y "/" configurados os sobra para cualquier uso normal...
+En el siguiente paso debemos configurar nuestro disco duro. Si habéis iniciado el pendrive usando UEFI requerirá que créeis una partición EFI para el arranque del sistema, si no podéis simplemente crear las particiones normalmente, hay [una guía de como hacer las particiones con gparted](https://github.com/rgb-x/system/issues/12#issue-476491788), pero no necesitáis otro programa si no queréis complicaros y tampoco tantas particiones con tener el arranque y "/" configurados os sobra para cualquier uso normal...
 
-A modo de ejemplo algo avanzado:
+## Almacenamiento Básico
+
+Primero eliminad las particiones si las hubiera del anterior sistema:
+
+![fdisk0](https://user-images.githubusercontent.com/560310/83324351-ffc8cb00-a264-11ea-8a68-38c244a3c7d3.png)
+
+Tras crear las particiones quedaría algo así:
+
+![fdisk1](https://user-images.githubusercontent.com/560310/83324311-b1b3c780-a264-11ea-876f-0629d9206ef9.png)
+
+## Almacenamiento Avanzado
+
+Si queréis guardar tus saves (home) y tus roms (/opt/systems) en otras particiones, para evitar tener que borrarlas si quieres reinstalar o actualizar (en un futuro). Podéis hacer particiones separadas para estos directorios (en linux no hay unidades de disco separadas todo puede ser parte del sistema).
+
+A modo de ejemplo avanzado _sirmagb_ compartió unas fotos de cómo el particionó su sistema:
 ![particiones del disco estado inicial](https://user-images.githubusercontent.com/51505710/62419773-c5b08c00-b688-11e9-90c0-154bea1a146c.jpg)
 
 Repasemos las diferentes particiones:
@@ -54,7 +72,7 @@ Repasemos las diferentes particiones:
 * La partición de **60 GB**, es donde se va a instalar el sistema RGBux, su punto de montaje es: **/**
 * La partición de **1750 GB**, es donde se van a copiar los juegos, su punto de montaje es: **/opt/systems**. (opcional) *En el desplegable no existe esta opción, la necesitaréis escribir a mano.*
 
-Tener en cuenta que es un ejemplo con un disco duro de 2 TB, extrapolarlo a la capacidad de vuestro disco duro. Ahora os pongo unas capturas de lo explicado sobre los puntos de montaje:
+Tened en cuenta que es un ejemplo con un disco duro de 2 TB, extrapolarlo a la capacidad de vuestro disco duro. Ahora os pongo unas capturas de lo explicado sobre los puntos de montaje:
 ![establezco los 500 mbs como bot-efi](https://user-images.githubusercontent.com/51505710/62419840-bc73ef00-b689-11e9-9c7c-a49cd5059daf.jpg)
 ![establezco particion de 15 gbs como home](https://user-images.githubusercontent.com/51505710/62419846-cd246500-b689-11e9-991f-4e71524c383f.jpg)
 ![establezco particion 60 gbs como raiz](https://user-images.githubusercontent.com/51505710/62419849-de6d7180-b689-11e9-96a7-ff07b969e4c0.jpg)
@@ -65,18 +83,21 @@ Y cuando tenemos todos los puntos de montaje establecidos, podemos pulsar en el 
 # Últimos pasos
 
 Los últimos pasos ya es simplemente iniciar el proceso de la copia de ficheros:
-![instalar usando este punto de restauracion](https://user-images.githubusercontent.com/51505710/62419861-22f90d00-b68a-11e9-9263-0b398bd3a240.jpg)
+
+![instalar usando este punto de restauracion](https://user-images.githubusercontent.com/560310/83324472-c0e74500-a265-11ea-99ae-5c745396c4ca.png)
 
 Confirmamos y comienza la instalación:
-![instalando el sistema](https://user-images.githubusercontent.com/51505710/62419869-40c67200-b68a-11e9-8051-1639573910ef.jpg)
+
+![instalando el sistema](https://user-images.githubusercontent.com/560310/83324498-e07e6d80-a265-11ea-8fe7-0b3e69e0c29e.png)
 
 Cuando termine el proceso, nos muestra el siguiente mensaje:
-![instalacion del sistema completado](https://user-images.githubusercontent.com/51505710/62419876-5f2c6d80-b68a-11e9-877c-fea9152f53f3.jpg)
+![instalacion del sistema completado](https://user-images.githubusercontent.com/560310/83324509-eecc8980-a265-11ea-8f52-2a742f3d67a3.png)
 
 # Finalizando la Instalación
 
 Pulsamos OK y nos devuelve al escritorio, donde debemos pulsar en el icono de apagar el sistema:
-![apagar pc](https://user-images.githubusercontent.com/51505710/62419883-7ff4c300-b68a-11e9-9d04-a40da4ef6612.jpg)
+
+![apagar pc](https://user-images.githubusercontent.com/560310/83324513-f9871e80-a265-11ea-9475-b6aacca271be.png)
 
 Apagamos el Pc, desconectamos nuestro monitor de PC o el que usemos para la instalación. Y ya podemos conectar nuestro cable del PC a nuestro CRT. Y tenemos nuestro RGBux instalado!!
 
