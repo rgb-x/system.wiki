@@ -110,7 +110,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 # Super Nintendo - SNES / SNES MSU1 (RA)
 * Cores: snes9x_libretro, bsnes_mercury_performance_libretro, bsnes_mercury_accuracy_libretro, snes9x2005_plus_libretro, mesen-s_libretro
 * ROMS: .zip .smc .sfc
-* bsnes_*_libretro.cfg: to force use a TV compatible 1920x super-resolution (crt_switch_resolution_super = "1920")
+* bsnes_*_libretro.cfg: to force use a more compatible 1920x super-resolution (crt_switch_resolution_super = "1920")
 
 # OpenBOR  (openbor) :factory_worker: 
 * WIP (RC7)
