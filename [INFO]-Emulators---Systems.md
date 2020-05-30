@@ -12,7 +12,7 @@ Si quieres añadir nuevos emuladores o sistemas es tan sencillo como editar el f
 
 * Los emuladores **Standalone** (independientes de RA) pueden necesitar que se configuren sus opciones o controles independientemente. Pulsa en **Quit EmulationStation** y el escritorio se iniciará...
 
-:warning: **_comprueba que tus extensiones están en minúscula para evitar posibles problemas_**
+:warning: **_Comprueba que tus extensiones están en minúscula para evitar posibles problemas_**
 
 # 3DO (RA)
 * Core: 4do_libretro 
