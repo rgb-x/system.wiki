@@ -60,7 +60,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * Configs: /home/arcade/.mame
 * Saves: /home/arcade/Saves/mame
 * default-ra version: mame2010 (change in his launcher: /opt/RGBux/frontend/launchers/run_lr-mame.sh)
-* Launcher: If you want just some roms working with RA, place an empty file with romname on roms and copy the ra-rom-version on /opt/systems/mame/mame2010. Ex: place fantjour.zip (empty file) on /opt/systems/mame/roms, place fantjour.zip (mame2010 version) on /opt/systems/mame/mame2010 in EmulationStation press [SELECT] and configure this rom to run with his launcher run_lr-mame.sh
+* Launcher: If you want just some roms working with RA, place an empty file with the _romname.zip_ on `roms` and copy the _ra-rom-version_ on `/opt/systems/mame/mame2010`. Ex: place _fantjour.zip_ (empty file) on `/opt/systems/mame/roms`, place _fantjour.zip_ (mame2010 version) on `/opt/systems/mame/mame2010` in EmulationStation press [SELECT] and configure this rom to run with his launcher **run_lr-mame.sh**
 
 # HBmame (groovymame) :factory_worker: 
 * WIP (RC7)
