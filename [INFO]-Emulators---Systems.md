@@ -1,6 +1,6 @@
 Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 
-* All standalone emualtor could be need configure on Desktop: **Quit EmulationStation** and desktop starts...
+* All **Standalone** emulators could be need configure on Desktop: **Quit EmulationStation** and desktop starts...
 
 :warning: **_Please check the extension of all your roms are in LOWERCASE to avoid problems_**
 
@@ -47,7 +47,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * Core: bluemsx_libretro
 * ROMS: .zip
 
-# Daphne (daphne)
+# Daphne (Standalone)
 * Standalone: /opt/daphne/[daphne/singe]
 * Launcher: Create an empty file with extension .singe or .daphne in /opt/systems/daphne/games to launch the game with each core. Ex: lair.daphne or hayate.singe
 
@@ -68,7 +68,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 # Model 2 (wine) :factory_worker: 
 * WIP (RC7)
 
-# Model 3 (supermodel custom)
+# Model 3 (Standalone)
 * Standalone: /opt/supermodel/supermodel-fs
 * Configs/Saves: /home/arcade/Saves/model3
 * ROMS: .zip
@@ -123,11 +123,11 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * Cores: pcsx_rearmed_libretro, mednafen_psx_libretro, mednafen_psx_hw_libretro
 * ROMS: .cue .bin .pbp .iso .chd
 
-# Playstation 2 (pcsx2)
-* Requieres install: RGBux / installers
+# Playstation 2 (Standalone)
+* Requieres install: RGBux / installers / PS2
 * ROMS: .iso .cue .bin .mds
 
-# Playstation Portable (ppsspp)
+# Playstation Portable (Standalone)
 * PATH: /opt/ppsspp/PPSSPPSDL
 * ROMS: .iso .cso
 
@@ -139,7 +139,7 @@ Add new systems/cores/paths: SMB (emulationstation) and edit es_systems.cfg
 * Cores: genesis_plus_gx_libretro, picodrive_libretro
 * ROMS: .chd .cue
 
-# Sega Dreamcast - DC (redream)
+# Sega Dreamcast - DC (Standalone)
 * PATH: /opt/redream/redream
 * Config: /opt/redream/redream.cfg
 * ROMS: .zip .cdi .gdi .chd
