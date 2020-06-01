@@ -184,6 +184,7 @@ Si quieres añadir nuevos emuladores o sistemas es tan sencillo como editar el f
 ## Playstation 2 (Standalone)
 * Requieres install: RGBux / installers / PS2
 * ROMS: .iso .cue .bin .mds
+* SETUP: /opt/games/PCSX2-linux.sh
 * Guide: https://github.com/rgb-x/system/wiki/%5BGUIA%5D-Configuracion-de-PCSX2-con-RGBUX-(es)
 
 ## Playstation Portable (Standalone)
