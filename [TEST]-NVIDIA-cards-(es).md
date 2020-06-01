@@ -1,4 +1,9 @@
 # :large_blue_circle: nvidia - nouveau :factory_worker: 
+# :large_blue_circle: intel - KMS :factory_worker: 
+
+# Success :+1: 
+* GTX 285 (all native resolutions tested are stable) :green_circle: 
+* GTX 450/750 (broken one mode 320x240@60) :yellow_circle: 
 
 ## Fallos
 
