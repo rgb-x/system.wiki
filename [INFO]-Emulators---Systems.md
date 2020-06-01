@@ -129,6 +129,7 @@ Si quieres añadir nuevos emuladores o sistemas es tan sencillo como editar el f
 ## Model 3 (Standalone)
 * Standalone: /opt/supermodel/supermodel-fs
 * Configs/Saves: /home/arcade/Saves/model3
+* Official Doc: [https://www.supermodel3.com/Usage.html](https://www.supermodel3.com/Usage.html)
 * ROMS: .zip
 
 ## MSX (RA)
