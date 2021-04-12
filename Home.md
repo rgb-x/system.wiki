@@ -1,7 +1,7 @@
 Welcome to RGBux documentation.
 
 # Telegram Group
-https://t.me/RGBux
+https://t.me/RGBux_News
 
 # Install RGBux
 
